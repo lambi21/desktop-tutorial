@@ -1,5 +1,5 @@
-# Welcome to GitHub Desktop!
+# rclone (personal use)
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+A private application I use to access my own Google Drive with [rclone](https://rclone.org).
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+[Privacy Policy](https://lambi21.github.io/desktop-tutorial/privacy)
